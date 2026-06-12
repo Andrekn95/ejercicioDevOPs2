@@ -11,8 +11,8 @@ permissions:
 
 env:
   # Definimos directamente la ruta de tu imagen en minúsculas para evitar errores de Docker
-  REGISTRY_IMAGE: ghcr.io/andrekn95/devops-flask-postgres
-  IMAGE_TAG: 3.0.0
+  REGISTRY_IMAGE: ghcr.io/andrekn95/ejerciciodevops2
+  IMAGE_TAG: 1.0.0
 
 jobs:
 
