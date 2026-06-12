@@ -12,7 +12,7 @@ app = Flask(__name__)
 # --- REQUERIMIENTO: Configuración mediante Variables de Entorno ---
 APP_NAME = os.getenv("APP_NAME", "Mi Aplicación DevOps")
 # IMPORTANTE: Empezamos en la versión 1.0.0 como pide el examen
-APP_VERSION = os.getenv("APP_VERSION", "1.0.0")
+APP_VERSION = os.getenv("APP_VERSION", "2.0.0")
 
 DB_HOST = os.getenv("DB_HOST", "db")
 DB_NAME = os.getenv("DB_NAME", "postgres")

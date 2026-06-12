@@ -12,7 +12,7 @@ permissions:
 env:
   # Definimos directamente la ruta de tu imagen en minúsculas para evitar errores de Docker
   REGISTRY_IMAGE: ghcr.io/andrekn95/ejerciciodevops2
-  IMAGE_TAG: 1.0.0
+  IMAGE_TAG: 2.0.0
 
 jobs:
 
